@@ -5,7 +5,7 @@ Script JavaScript tự động hoàn thành phiếu khảo sát **Lấy ý kiế
 > **Lưu ý:** Công cụ chỉ mang tính chất hỗ trợ thao tác nhanh. Khuyến khích sinh viên tự đọc và đánh giá khách quan đối với các học phần thực sự cần đóng góp ý kiến.
 
 ## ✨ Tính năng
-- Tự động chọn đáp án theo tỷ lệ ngẫu nhiên: **80% Mức 5 (Rất tốt)**, **20% Mức 3 (Khá) hoặc Mức 4 (Tốt)**.
+- Tự động chọn đáp án theo tỷ lệ ngẫu nhiên: **80% Mức 5 (Rất tốt)**, **20% Mức 3 (Khá) hoặc Mức 4 (Tốt)**. Nếu muốn thay đổi tỷ lệ này hãy đọc file [`userscript.user.js`](./userscript.user.js),
 - Tự động bấm nút **Hoàn thành** và xử lý popup xác nhận (nếu có).
 - Tự động mở dropdown Vuestic UI và chuyển sang lớp học phần **(Chưa đánh giá)** tiếp theo cho đến khi hoàn tất toàn bộ.
 - Hỗ trợ dừng khẩn cấp giữa chừng.
